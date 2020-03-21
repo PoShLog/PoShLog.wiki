@@ -81,7 +81,7 @@ Following values are allowed:
 * Information
 * Warning
 * Error
-* Fata
+* Fatal
 
 |||
 |-|-|
