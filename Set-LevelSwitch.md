@@ -21,7 +21,7 @@ Let's assume we created level switch at minimum level `Verbose` using [`New-Leve
 $levelSwitch = New-LevelSwitch -MinimumLevel Verbose
 ```
 
-and we used `$levelSwitch` variable in logger setup(see [New-Logger](https://github.com/TomasBouda/PoShLog/wiki/New-Logger) and [Set-MinimumLevel `-ControlledBy` parameter TODO anchor link](https://github.com/TomasBouda/PoShLog/wiki/Set-MinimumLevel) ):
+and we used `$levelSwitch` variable in logger setup(see [New-Logger](https://github.com/TomasBouda/PoShLog/wiki/New-Logger) and [Set-MinimumLevel `-ControlledBy` parameter](https://github.com/TomasBouda/PoShLog/wiki/Set-MinimumLevel#-controlledby)):
 
 ```ps1
 New-Logger |
@@ -31,7 +31,7 @@ New-Logger |
     Start-Logger
 ```
 
-**Example 1: Changing minimum log level to `Debug` at runtime**
+##### Example 1: Changing minimum log level to `Debug` at runtime
 
 ```ps1
 Write-VerboseLog 'Verbose message that gets logged'
@@ -55,7 +55,7 @@ You can see, that after changing minimum level to `Debug`, `Verbose` event messa
 
 ## Parameters
 
-`-LevelSwitch`
+##### `-LevelSwitch`
 
 Instance of LoggingLevelSwitch to change. You can create instance of LoggingLevelSwitch using cmdlet [`New-LevelSwitch`](https://github.com/TomasBouda/PoShLog/wiki/New-LevelSwitch).
 
@@ -67,7 +67,7 @@ Instance of LoggingLevelSwitch to change. You can create instance of LoggingLeve
 | Accept pipeline input: | True (ByValue) |
 | Accept wildcard characters: | False |
 
-`-MinimumLevel`
+##### `-MinimumLevel`
 
 Sets current minimum level, below which no events should be generated
 
