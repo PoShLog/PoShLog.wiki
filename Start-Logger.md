@@ -29,7 +29,7 @@ Starts logging. This cmdlet is crucial for leveraging all functinalities of Seri
 Start-Logger -FilePath 'C:\Logs\test.log' -Console
 ```
 
-**Example 2: Setup logger that logs into `'C:\Logs\test.log'` and console host**
+**Example 2: Setup logger that logs into `'C:\Logs\test.log'` and console host using fluent API**
 
 ```ps1
 New-Logger |
@@ -47,3 +47,50 @@ New-Logger |
     Add-SinkConsole -OutputTemplate "[{EnvironmentUserName}{MachineName} {Timestamp:HH:mm:ss} {Level:u3}] {Message:lj}{NewLine}{Exception}" -RestrictedToMinimumLevel Verbose |
     Start-Logger
 ```
+
+**Example 4: Setup logger that logs into console host only - short verion**
+
+Note that if you don't specify any sink (`-Console` or `-FilePath 'C:\Log\...'`), console sink is cretated by default.
+
+```ps1
+Start-Logger
+```
+
+## Parameters
+
+`-LoggerConfig`
+
+Instance of LoggerConfiguration that is already setup.
+
+|||
+|-|-|
+| Type: | LoggerConfiguration |
+| Position: | Named |
+| Default value: | None |
+| Accept pipeline input: | True (ByValue) |
+| Accept wildcard characters: | False |
+
+`-MinimumLevel`
+
+Sets current minimum level, below which no events should be generated
+
+|||
+|-|-|
+| Type: | LogEventLevel |
+| Position: | Named |
+| Default value: | Information |
+| Accept pipeline input: | False |
+| Accept wildcard characters: | False |
+
+`-Console`
+
+Setups console sink. All event messages will be writen to console host.
+
+|||
+|-|-|
+| Type: | SwitchParameter |
+| Position: | Named |
+| Default value: | False |
+| Accept pipeline input: | False |
+| Accept wildcard characters: | False |
+
