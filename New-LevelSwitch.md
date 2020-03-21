@@ -35,7 +35,7 @@ and using this `$levelSwitch` variable we can then change current minimum loggin
 ```ps1
 Write-VerboseLog 'Verbose message that gets logged'
 
-Set-LevelSwitch -MinimumLevel Debug
+Set-LevelSwitch $levelSwitch -MinimumLevel Debug
 
 Write-VerboseLog 'Verbose message that is not logged because of changed level switch minimum level'
 Write-DebugLog 'Debug message that gets logged'
