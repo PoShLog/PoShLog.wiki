@@ -14,7 +14,7 @@ It't basicaly first cmdlet that must be used in order to setup logger. If you wa
 
 ## Examples
 
-Setup logger that logs into "C:\Logs\test.log" and consoe host.
+Setup logger that logs into `"C:\Logs\test.log"` and consoe host.
 
 ```ps1
 New-Logger |
