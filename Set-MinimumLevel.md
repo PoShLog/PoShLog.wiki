@@ -104,7 +104,7 @@ Following values are allowed:
 
 ##### `-ControlledBy`
 
-Instance of LoggingLevelSwitch. This parameter is used to change logging level at runtime.
+Instance of LoggingLevelSwitch. This parameter is used to change logging level at runtime. You can create instance of LoggingLevelSwitch using cmdlet [`New-LevelSwitch`](https://github.com/TomasBouda/PoShLog/wiki/New-LevelSwitch).
 
 |||
 |-|-|
