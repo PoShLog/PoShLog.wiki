@@ -69,7 +69,7 @@ Using this `$levelSwitch` variable we can then change current minimum logging le
 
 ## Parameters
 
-`-LoggerConfig`
+##### `-LoggerConfig`
 
 Instance of LoggerConfiguration
 
@@ -81,7 +81,7 @@ Instance of LoggerConfiguration
 | Accept pipeline input: | True (ByValue) |
 | Accept wildcard characters: | False |
 
-`-Value`
+##### `-Value`
 
 Sets current minimum level, below which no events should be generated.
 
@@ -102,7 +102,7 @@ Following values are allowed:
 | Accept pipeline input: | False |
 | Accept wildcard characters: | False |
 
-`-ControlledBy`
+##### `-ControlledBy`
 
 Instance of LoggingLevelSwitch. This parameter is used to change logging level at runtime.
 
