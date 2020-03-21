@@ -108,7 +108,7 @@ Setups File sink at given path. All messages will be written to given file path.
 
 `-FileRollingInterval`
 
-The interval at which logging will roll over to a new file.
+The interval at which logging will roll over to a new file. Let's say you set `-FilePath 'C:\Logs\test-.log'` and `-FileRollingInterval Day`, then logger will create file `C:\Logs\test-20200321.log` assuming today date is 21.03.2020. Next day, logger will create file `C:\Logs\test-20200322.log` and so on until file count in directory hits 31(If you want to alter this setting use `Add-SinkFile` cmdlet with `-RetainedFileCountLimit` parameter).
 
 Following values are allowed:
 
