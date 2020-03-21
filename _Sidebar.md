@@ -1,5 +1,7 @@
 = [**Home**](https://github.com/TomasBouda/PoShLog/wiki)
 
+= [**Getting Started**](https://github.com/TomasBouda/PoShLog/wiki/Getting-started)
+
 = [**Cmdlets**](https://github.com/TomasBouda/PoShLog/wiki/Cmdlets)
 
 == **Core**
