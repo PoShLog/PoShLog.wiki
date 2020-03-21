@@ -94,3 +94,35 @@ Setups console sink. All event messages will be writen to console host.
 | Accept pipeline input: | False |
 | Accept wildcard characters: | False |
 
+`-FilePath`
+
+Setups File sink at given path. All messages will be written to given file path.
+
+|||
+|-|-|
+| Type: | String |
+| Position: | Named |
+| Default value: |  |
+| Accept pipeline input: | False |
+| Accept wildcard characters: | False |
+
+`-FileRollingInterval`
+
+The interval at which logging will roll over to a new file.
+
+Following values are allowed:
+
+* Infinite
+* Year
+* Month
+* Day
+* Hour
+* Minute
+
+|||
+|-|-|
+| Type: | RollingInterval |
+| Position: | Named |
+| Default value: | Infinite |
+| Accept pipeline input: | False |
+| Accept wildcard characters: | False |
