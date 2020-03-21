@@ -72,7 +72,16 @@ Instance of LoggerConfiguration that is already setup.
 
 `-MinimumLevel`
 
-Sets current minimum level, below which no events should be generated
+Sets current minimum level, below which no events should be generated.
+
+Following values are allowed:
+
+* Verbose
+* Debug
+* Information
+* Warning
+* Error
+* Fata
 
 |||
 |-|-|
