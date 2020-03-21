@@ -23,13 +23,13 @@ Starts logging. This cmdlet is crucial for leveraging all functinalities of Seri
 
 ## Examples
 
-**Example 1: Setup logger that logs into `'C:\Logs\test.log'` and console host - short verion**
+##### Example 1: Setup logger that logs into `'C:\Logs\test.log'` and console host - short verion
 
 ```ps1
 Start-Logger -FilePath 'C:\Logs\test.log' -Console
 ```
 
-**Example 2: Setup logger that logs into `'C:\Logs\test.log'` and console host using fluent API**
+##### Example 2: Setup logger that logs into `'C:\Logs\test.log'` and console host using fluent API
 
 ```ps1
 New-Logger |
@@ -38,7 +38,7 @@ New-Logger |
     Start-Logger
 ```
 
-**Example 3: Setup logger that logs into `'C:\Logs\test.log'` and console host with more options specified**
+##### Example 3: Setup logger that logs into `'C:\Logs\test.log'` and console host with more options specified
 
 ```ps1
 
@@ -48,7 +48,7 @@ New-Logger |
     Start-Logger
 ```
 
-**Example 4: Setup logger that logs into console host only - short verion**
+##### Example 4: Setup logger that logs into console host only - short verion
 
 Note that if you don't specify any sink (`-Console` or `-FilePath 'C:\Log\...'`), console sink is cretated by default.
 
@@ -58,7 +58,7 @@ Start-Logger
 
 ## Parameters
 
-`-LoggerConfig`
+##### `-LoggerConfig`
 
 Instance of LoggerConfiguration that is already setup.
 
@@ -70,7 +70,7 @@ Instance of LoggerConfiguration that is already setup.
 | Accept pipeline input: | True (ByValue) |
 | Accept wildcard characters: | False |
 
-`-MinimumLevel`
+##### `-MinimumLevel`
 
 Sets current minimum level, below which no events should be generated.
 
@@ -91,7 +91,7 @@ Following values are allowed:
 | Accept pipeline input: | False |
 | Accept wildcard characters: | False |
 
-`-Console`
+##### `-Console`
 
 Setups console sink. All event messages will be writen to console host.
 
@@ -103,7 +103,7 @@ Setups console sink. All event messages will be writen to console host.
 | Accept pipeline input: | False |
 | Accept wildcard characters: | False |
 
-`-FilePath`
+##### `-FilePath`
 
 Setups File sink at given path. All messages will be written to given file path.
 
@@ -115,7 +115,7 @@ Setups File sink at given path. All messages will be written to given file path.
 | Accept pipeline input: | False |
 | Accept wildcard characters: | False |
 
-`-FileRollingInterval`
+##### `-FileRollingInterval`
 
 The interval at which logging will roll over to a new file. Let's say you set `-FilePath 'C:\Logs\test-.log'` and `-FileRollingInterval Day`, then logger will create file `C:\Logs\test-20200321.log` assuming today date is 21.03.2020. Next day, logger will create file `C:\Logs\test-20200322.log` and so on until file count in directory hits 31(If you want to alter this setting use `Add-SinkFile` cmdlet with `-RetainedFileCountLimit` parameter).
 
