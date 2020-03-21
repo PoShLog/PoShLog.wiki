@@ -4,6 +4,7 @@ Creates instance of serilog logger configuration
 
 ```ps1
 New-Logger
+    [<CommonParameters>]
 ```
 ## Description
 
