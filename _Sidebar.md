@@ -7,3 +7,4 @@
       * [**Close-Logger**](https://github.com/TomasBouda/PoShLog/wiki/Close-Logger)
    * LevelSwitch
       * [**New-LevelSwitch**](https://github.com/TomasBouda/PoShLog/wiki/New-LevelSwitch)
+      * [**Set-LevelSwitch**](https://github.com/TomasBouda/PoShLog/wiki/Set-LevelSwitch)
