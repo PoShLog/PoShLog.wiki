@@ -11,7 +11,7 @@ Set-LevelSwitch
 
 ## Description
 
-Cmdlet is used to change minimum logging level of given switch level at runtime.
+Cmdlet is used to change minimum logging level of given switch at runtime.
 
 ## Examples
 
@@ -21,7 +21,7 @@ Let's assume we created level switch at minimum level `Verbose` using [`New-Leve
 $levelSwitch = New-LevelSwitch -MinimumLevel Verbose
 ```
 
-and we used `$levelSwitch` variable in logger setup(see `-ControlledBy` parameter):
+and we used `$levelSwitch` variable in logger setup(see [New-Logger](https://github.com/TomasBouda/PoShLog/wiki/New-Logger) and [Set-MinimumLevel `-ControlledBy` parameter TODO anchor link](https://github.com/TomasBouda/PoShLog/wiki/Set-MinimumLevel) ):
 
 ```ps1
 New-Logger |
