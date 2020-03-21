@@ -1,4 +1,7 @@
 * **Home**
-* **Cmdlets**
+* [**Cmdlets**](https://github.com/TomasBouda/PoShLog/wiki/Cmdlets)
    * Core
       * [**New-Logger**](https://github.com/TomasBouda/PoShLog/wiki/New-Logger)
+      * [**Start-Logger**](https://github.com/TomasBouda/PoShLog/wiki/Start-Logger)
+      * [**Close-Logger**](https://github.com/TomasBouda/PoShLog/wiki/Close-Logger)
+   * LevelSwitch
