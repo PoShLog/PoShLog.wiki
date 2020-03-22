@@ -56,3 +56,28 @@ Write-DebugLog 'Test debug message'
 Close-Logger
 ```
 
+## Write messages
+
+Logging is all about writing event messages. PoShLog offers 6 levels of messages: `Verbose`, `Debug`, `Information`, `Warning`, `Error`, `Fatal`. That's 6 cmdlets: `Write-VerboseLog`, `Write-DebugLog`, `Write-InfoLog`, `Write-WarningLog`, `Write-ErrorLog`, `Write-FatalLog`. It's up to you to decide where to place them in your code and what level to choose. You can decide later which messages are generated dependant on their level using `Set-MinimumLevel` or 'Set-LevelSwitch'.
+
+##### Example 3: Write all levels of messages into console
+
+```ps1
+Import-Module PoShLog
+
+Start-Logger # Short version
+
+# Test all log levels
+Write-VerboseLog 'Test verbose message'
+Write-DebugLog 'Test debug message'
+Write-InfoLog 'Test info message'
+Write-WarningLog 'Test warning message'
+Write-ErrorLog 'Test error message'
+Write-FatalLog 'Test fatal message'
+
+Close-Logger
+```
+
+## Close logger
+
+Don't forget to close logger at the end of every session. This releases all resources safely.
