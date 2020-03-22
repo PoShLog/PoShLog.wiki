@@ -1,0 +1,32 @@
+## Sinks
+
+Firts thing, you need to understand are sinks. Sinks are basically defined places where we want to log out event messages. So for example, we have file sink, that logs into file, console sink that outputs into console host and so on. Here are [supported sinks](https://github.com/TomasBouda/PoShLog/wiki/Sinks). 
+You can see all Serilog(C# library, PoShLog is built upon) sinks [here](https://github.com/serilog/serilog/wiki/Provided-Sinks), but keep in mind, that at this moment PoShLog supports just few of them. If you would like to implement sink into PoShLog, please raise an [issue](https://github.com/TomasBouda/PoShLog/issues).
+
+## Starting logger
+
+In order to log your messages into desired sinks, you need to create logger first. You have two options and selecting one of them depends on what you are trying to do and how much customization you need.
+
+### Short version
+
+To create and start logger quickly you can use `Start-Logger` cmdlet. It allows you to choose between Console and File sinks. Keep in mind that you can alter just few settings: `-MinimumLevel`, `-FilePath` and `-FileRollingInterval`. If you need more customization skip to [Full version](#full-version)
+
+##### Example 1: Start-Logger - log into file and console
+
+```ps1
+Import-Module PoShLog
+
+# Create and start new logger
+Start-Logger -FilePath 'C:\Data\my_awesome.log' -Console
+
+Write-InfoLog 'Hurrray, my first log message'
+Write-ErrorLog 'Oops, error occuered!'
+
+# Don't forget to close the logger
+Close-Logger
+```
+
+![usage_gif](https://github.com/TomasBouda/PoShLog/blob/dev/images/poshlog_example_simplest.gif?raw=true)
+
+### Full version
+
