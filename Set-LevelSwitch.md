@@ -26,7 +26,6 @@ and we used `$levelSwitch` variable in logger setup(see [New-Logger](https://git
 ```ps1
 New-Logger |
     Set-MinimumLevel -ControlledBy $levelSwitch |
-    Add-SinkFile -Path 'C:\Logs\test.log'
     Add-SinkConsole
     Start-Logger
 ```
