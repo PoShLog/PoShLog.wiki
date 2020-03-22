@@ -56,11 +56,55 @@ Write-DebugLog 'Test debug message'
 Close-Logger
 ```
 
+#### Output templates
+
+Text-based sinks use output templates to control message formatting. This formatting can be modified through the `-OutputTemplate` parameter:
+
+```ps1
+Add-SinkFile -Path 'log.txt' -OutputTemplate '{Timestamp:yyyy-MM-dd HH:mm:ss.fff zzz} [{Level:u3}] {Message:lj}{NewLine}{Exception}'
+```
+
+In example above you can see default template, using buil-in properties like `Level` and `Timestamp`. You can add more properties using enrichers TODO link. Add `{Properties:j}` to the output template to include additional context information.
+[See Serilog documentation](https://github.com/serilog/serilog/wiki/Configuration-Basics#output-templates).
+
+#### Minimum level
+
+Minimum level sets the log event level, bellow which no events will be generated.
+
+##### Example 3: Setting minimum level to `Debug`
+
+In this example, we set minimum level to `Debug`, that means log event messages with level `Debug` and higher(`Information`, `Warning`, `Error` and `Fatal`) will be processed and in this case written to console. Messages with lower levels - `Verbose`(Write-VerboseLog cmdlet) will be ignored. Default minimum level is `Information`.
+
+```ps1
+New-Logger |
+	Set-MinimumLevel -Value Debug |
+	Add-SinkConsole | 
+	Start-Logger
+```
+
+See all log event levels [here](https://github.com/TomasBouda/PoShLog/wiki/Log-event-levels).
+
+#### Overriding minimum level per sink
+
+Every provided sink supports `-RestrictedToMinimumLevel` parameter. This parameter is usefull in cases you want to wirte detailed logs in one location but less detailed in another. **Keep in mind that minimum level for sink can only be raised.** Lets see example.
+
+##### Example 4: Overriding minimum log level for Console sink
+
+In this example we can see, that debug and higher messages will be written into file, while `Information` and higher level messages will be written to the console.
+
+```ps1
+New-Logger |
+	Set-MinimumLevel -Value Debug |
+        Add-SinkFile -Path 'log.txt'
+	Add-SinkConsole -RestrictedToMinimumLevel Information  | 
+	Start-Logger
+```
+
 ## Write messages
 
 Logging is all about writing event messages. PoShLog offers 6 levels of messages: `Verbose`, `Debug`, `Information`, `Warning`, `Error`, `Fatal`. That's 6 cmdlets: `Write-VerboseLog`, `Write-DebugLog`, `Write-InfoLog`, `Write-WarningLog`, `Write-ErrorLog`, `Write-FatalLog`. It's up to you to decide where to place them in your code and what level to choose. You can decide later which messages are generated or not, dependant on their level using `Set-MinimumLevel` or 'Set-LevelSwitch'.
 
-##### Example 3: Write all levels of messages into console
+##### Example 5: Write all levels of messages into console
 
 ```ps1
 Import-Module PoShLog
