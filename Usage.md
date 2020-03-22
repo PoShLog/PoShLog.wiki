@@ -1,3 +1,7 @@
+## Quick info
+
+In order to log, you would want to set minimum level, below which no events should be generated, add locations(sinks) where to write event messages, eventualy add message enrichements.
+
 ## Sinks
 
 Firts thing, you need to understand are sinks. Sinks are basically defined places where we want to log our event messages. So for example, we have file sink, that logs into file, console sink that outputs into console host and so on. Here are [supported sinks](https://github.com/TomasBouda/PoShLog/wiki/Sinks). 
@@ -30,7 +34,7 @@ Close-Logger
 
 ### Full version
 
-In order to get maximum functionality from PoShLog, start configuring logger with `New-Logger` cmdlet. This allows you to setup logger using pipeline - very similar approach to C# fluent API. You can add as many sinks as you want, you can add enrichements and set initial minimum level. Checkout these cmdlets to learn more information: [`New-Logger`](https://github.com/TomasBouda/PoShLog/wiki/New-Logger), `Add-SinkFile`, `Add-SinkConsole`, [`Start-Logger`](https://github.com/TomasBouda/PoShLog/wiki/Start-Logger) TODO links
+In order to get maximum functionality from PoShLog, start configuring logger with [`New-Logger`](https://github.com/TomasBouda/PoShLog/wiki/New-Logger) cmdlet. This allows you to setup logger using pipeline - very similar approach to C# fluent API. You can add as many sinks as you want, you can add enrichements and set initial minimum level. Checkout these cmdlets to learn more information: [`New-Logger`](https://github.com/TomasBouda/PoShLog/wiki/New-Logger), `Add-SinkFile`, `Add-SinkConsole`, [`Start-Logger`](https://github.com/TomasBouda/PoShLog/wiki/Start-Logger) TODO links
 
 ##### Example 2: Log into file `C:\Data\my_awesome-*.log` with rolling(*every day new file*) and console at minimum level `Verbose`
 
@@ -38,14 +42,17 @@ In order to get maximum functionality from PoShLog, start configuring logger wit
 Import-Module PoShLog
 
 # Create new logger
-New-Logger |
-    Set-MinimumLevel -Value Verbose |
-    Add-SinkFile -Path 'C:\Data\my_awesome-.log' -RollingInterval Day |
-    Add-SinkConsole |
-    Start-Logger
+New-Logger | # Create new instance of logger configuration
+    Set-MinimumLevel -Value Verbose | # Set minimum level, below which no events should be generated
+    Add-SinkFile -Path 'C:\Data\my_awesome-.log' -RollingInterval Day | # Add sink that will write our event messages into file
+    Add-SinkConsole | # Add sink that will log our event messages into console host
+    Start-Logger # Start logging
 
+# Write few messages to test functionality
 Write-VerboseLog 'Test verbose message'
 Write-DebugLog 'Test debug message'
 
+# Close logger to release all resources, like `C:\Data\my_awesome-*.log` file
 Close-Logger
 ```
+
