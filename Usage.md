@@ -9,9 +9,9 @@ In order to log your messages into desired sinks, you need to create logger firs
 
 ### Short version
 
-To create and start logger quickly you can use `Start-Logger` cmdlet. It allows you to choose between Console and File sinks. Keep in mind that you can alter just few settings: `-MinimumLevel`, `-FilePath` and `-FileRollingInterval`. If you need more customization skip to [Full version](#full-version)
+To create and start logger quickly you can use `Start-Logger` cmdlet. It allows you to choose between Console and File sinks. Keep in mind that you can alter just few settings: `-MinimumLevel`, `-FilePath` and `-FileRollingInterval`. If you need more customization skip to [Full version](#full-version).
 
-##### Example 1: Start-Logger - log into file and console
+##### Example 1: Start-Logger - log into file `C:\Data\my_awesome.log` and console
 
 ```ps1
 Import-Module PoShLog
@@ -30,3 +30,22 @@ Close-Logger
 
 ### Full version
 
+In order to get maximum functionality from PoShLog, start configuring logger with `New-Logger` cmdlet. This allows you to setup logger using pipeline - very similar approach to C# fluent API. You can add as many sinks as you want, you can add enrichements and set initial minimum level. Checkout these cmdlets to learn more information: `New-Logger`, `Add-SinkFile`, `Add-SinkConsole`, `Start-Logger` TODO links
+
+##### Example 2: Log into file `C:\Data\my_awesome-*.log` with rolling(*every day new file*) and console at minimum level `Verbose`
+
+```ps1
+Import-Module PoShLog
+
+# Create new logger
+New-Logger |
+    Set-MinimumLevel -Value Verbose |
+    Add-SinkFile -Path 'C:\Data\my_awesome-.log' -RollingInterval Day |
+    Add-SinkConsole |
+    Start-Logger
+
+Write-VerboseLog 'Test verbose message'
+Write-DebugLog 'Test debug message'
+
+Close-Logger
+```
