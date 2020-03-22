@@ -1,0 +1,1 @@
+Built upon [Serilog](https://github.com/serilog/serilog). If you are missing some info, try to look at [serilog wiki](https://github.com/serilog/serilog/wiki).
