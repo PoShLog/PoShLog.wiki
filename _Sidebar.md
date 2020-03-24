@@ -23,3 +23,5 @@
    [**Set-LevelSwitch**](https://github.com/TomasBouda/PoShLog/wiki/Set-LevelSwitch)
 
   [**Sinks**](https://github.com/TomasBouda/PoShLog/wiki/Sinks)
+
+   [**Add-SinkConsole**](https://github.com/TomasBouda/PoShLog/wiki/Add-SinkConsole)
