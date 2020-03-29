@@ -1,6 +1,6 @@
 ## Core cmdlets
 
-* [[**New-Logger**|New-Logger]] - Creates new logger configuraton
+* **[[New-Logger|New-Logger]]** - Creates new logger configuraton
 * [[**Start-Logger**|Start-Logger]] - Creates new instance of logger, that writes to configured sinks
 * [[**Close-Logger**|Close-Logger]] - Resets Logger to the default and disposes the original if possible
 
