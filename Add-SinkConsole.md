@@ -50,7 +50,7 @@ New-Logger |
     Start-Logger
 ```
 
-![console sink format](https://github.com/TomasBouda/PoShLog/blob/dev/images/poshlog_example_addsinkconsole_format.png?raw=true)
+![console sink format](https://raw.githubusercontent.com/PoShLog/PoShLog/master/images/poshlog_example_addsinkconsole_format.png)
 
 ## Parameters
 

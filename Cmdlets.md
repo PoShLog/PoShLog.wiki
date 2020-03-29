@@ -1,8 +1,8 @@
 ## Core cmdlets
 
-* [**New-Logger**](https://github.com/TomasBouda/PoShLog/wiki/New-Logger) - Creates new logger configuraton
-* [**Start-Logger**](https://github.com/TomasBouda/PoShLog/wiki/Start-Logger) - Creates new instance of logger, that writes to configured sinks
-* [**Close-Logger**](https://github.com/TomasBouda/PoShLog/wiki/Close-Logger) - Resets Logger to the default and disposes the original if possible
+* [[**New-Logger**|New-Logger]] - Creates new logger configuraton
+* [[**Start-Logger**|Start-Logger]] - Creates new instance of logger, that writes to configured sinks
+* [[**Close-Logger**|Close-Logger]] - Resets Logger to the default and disposes the original if possible
 
 ## LevelSwitch cmdlets
 

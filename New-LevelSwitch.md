@@ -10,7 +10,7 @@ New-LevelSwitch
 
 ## Description
 
-Creates logging level switch that can dynamically controll logging level, below which no events should be generated. 
+Creates logging level switch that can dynamically controll logging level, below which no events should be generated.
 
 ## Examples
 

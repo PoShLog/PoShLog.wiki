@@ -46,4 +46,4 @@ In case you would like to install **non stable** preview version, run following(
 Install-Module -Name PoShLog -AllowPrerelease
 ```
 
-[Continue to Usage](https://github.com/TomasBouda/PoShLog/wiki/Usage)
+[[Continue to Usage|Usage]]
