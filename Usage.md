@@ -4,7 +4,7 @@ In order to log, you would want to set minimum level, below which no events shou
 
 ## Sinks
 
-Firts thing, you need to understand are sinks. Sinks are basically locations where we want to log our event messages. So for example, we have file sink, that logs into file, console sink that outputs into console host and so on. Here are [supported sinks](https://github.com/TomasBouda/PoShLog/wiki/Sinks). 
+Firts thing, you need to understand are sinks. Sinks are basically locations where we want to log our event messages. So for example, we have file sink, that logs into file, console sink that outputs into console host and so on. Here are [[supported sinks|Sinks]].
 You can see all Serilog(C# library, PoShLog is built upon) sinks [here](https://github.com/serilog/serilog/wiki/Provided-Sinks), but keep in mind, that at this moment PoShLog supports just few of them. If you would like to implement sink into PoShLog, please raise an [issue](https://github.com/TomasBouda/PoShLog/issues).
 
 ## Starting logger
@@ -13,7 +13,7 @@ In order to log your messages into desired sinks, you need to create logger firs
 
 ### Short version
 
-To create and start logger quickly you can use [`Start-Logger`](https://github.com/TomasBouda/PoShLog/wiki/Start-Logger) cmdlet. It allows you to choose between Console and File sinks only. Keep in mind that you can alter just few settings: [`-MinimumLevel`](https://github.com/TomasBouda/PoShLog/wiki/Start-Logger#-minimumlevel), [`-FilePath`](https://github.com/TomasBouda/PoShLog/wiki/Start-Logger#-filepath) and [`-FileRollingInterval`](https://github.com/TomasBouda/PoShLog/wiki/Start-Logger#-filerollinginterval). If you need more customization skip to [Full version](#full-version).
+To create and start logger quickly you can use [[`Start-Logger`|Start-Logger]] cmdlet. It allows you to choose between Console and File sinks only. Keep in mind that you can alter just few settings: [`-MinimumLevel`](https://github.com/TomasBouda/PoShLog/wiki/Start-Logger#-minimumlevel), [[`-FilePath`|Start-Logger#-filepath]] and [[`-FileRollingInterval`|Start-Logger#-filerollinginterval]]. If you need more customization skip to [Full version](#full-version).
 
 ##### Example 1: Start-Logger - log into file `C:\Data\my_awesome.log` and console
 
@@ -30,11 +30,11 @@ Write-ErrorLog 'Oops, error occuered!'
 Close-Logger
 ```
 
-![usage_gif](https://github.com/TomasBouda/PoShLog/blob/dev/images/poshlog_example_simplest.gif?raw=true)
+![usage_gif](https://raw.githubusercontent.com/PoShLog/PoShLog/master/images/poshlog_example_simplest.gif)
 
 ### Full version
 
-In order to get maximum functionality from PoShLog, start configuring logger with [`New-Logger`](https://github.com/TomasBouda/PoShLog/wiki/New-Logger) cmdlet. This allows you to setup logger using pipeline - very similar approach to C# fluent API. You can add as many sinks as you want, you can add enrichements and set initial minimum level. Checkout these cmdlets to learn more information: [`New-Logger`](https://github.com/TomasBouda/PoShLog/wiki/New-Logger), `Add-SinkFile`, `Add-SinkConsole`, [`Start-Logger`](https://github.com/TomasBouda/PoShLog/wiki/Start-Logger) TODO links
+In order to get maximum functionality from PoShLog, start configuring logger with [[`New-Logger`|New-Logger]] cmdlet. This allows you to setup logger using pipeline - very similar approach to C# fluent API. You can add as many sinks as you want, you can add enrichements and set initial minimum level. Checkout these cmdlets to learn more information: [[`New-Logger`|New-Logger]], `Add-SinkFile`, [[`Add-SinkConsole`|Add-SinkConsole]], [[`Start-Logger`|Start-Logger]].
 
 ##### Example 2: Log into file `C:\Data\my_awesome-*.log` with rolling(*every day new file*) and console at minimum level `Verbose`
 
@@ -77,12 +77,12 @@ In this example, we set minimum level to `Debug`, that means log event messages 
 
 ```ps1
 New-Logger |
-	Set-MinimumLevel -Value Debug |
-	Add-SinkConsole | 
-	Start-Logger
+    Set-MinimumLevel -Value Debug |
+    Add-SinkConsole |
+    Start-Logger
 ```
 
-See all log event levels [here](https://github.com/TomasBouda/PoShLog/wiki/Log-event-levels).
+See all log event levels [[here|Log-event-levels]].
 
 #### Overriding minimum level per sink
 
@@ -94,10 +94,10 @@ In this example we can see, that debug and higher messages will be written into 
 
 ```ps1
 New-Logger |
-	Set-MinimumLevel -Value Debug |
+    Set-MinimumLevel -Value Debug |
         Add-SinkFile -Path 'log.txt'
-	Add-SinkConsole -RestrictedToMinimumLevel Information  | 
-	Start-Logger
+    Add-SinkConsole -RestrictedToMinimumLevel Information  |
+    Start-Logger
 ```
 
 ## Write messages
