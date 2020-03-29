@@ -29,7 +29,7 @@ Allows you to log event messages in given file.
 
 ##### Example 1: Minimum setup needed to log into file
 
-In this example all log messages will be written into `C:\Logs\log.txt`
+In this example all log messages will be written into `C:\Logs\log.txt`.
 
 ```ps1
 New-Logger |
@@ -65,16 +65,6 @@ System.Management.Automation.ItemNotFoundException: Cannot find path 'C:\somefil
    at System.Management.Automation.LocationGlobber.GetGlobbedMonadPathsFromMonadPath(String path, Boolean allowNonexistingPaths, CmdletProviderContext context, CmdletProvider& providerInstance)
    at Microsoft.PowerShell.Commands.ContentCommandBase.ResolvePaths(String[] pathsToResolve, Boolean allowNonexistingPaths, Boolean allowEmptyResult, CmdletProviderContext currentCommandContext)
  {}
-```
-
-##### Example 4: Formatting console output
-
-Here we alter parameter `-OutputTemplate` to add formatting property `{Properties:j}` to add all event property values that don't appear elsewhere in the output.
-
-```ps1
-New-Logger |
-    Add-SinkConsole -OutputTemplate '[{Timestamp:HH:mm:ss} {Level:u3}] {Message:lj}{Properties:j}{NewLine}{Exception}' |
-    Start-Logger
 ```
 
 ## Parameters

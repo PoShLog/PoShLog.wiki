@@ -64,7 +64,7 @@ Text-based sinks use output templates to control message formatting. This format
 Add-SinkFile -Path 'log.txt' -OutputTemplate '{Timestamp:yyyy-MM-dd HH:mm:ss.fff zzz} [{Level:u3}] {Message:lj}{NewLine}{Exception}'
 ```
 
-In example above you can see default template, using buil-in properties like `Level` and `Timestamp`. You can add more properties using enrichers TODO link. Add `{Properties:j}` to the output template to include additional context information.
+In example above you can see default template, using buil-in properties like `Level` and `Timestamp`. You can add more properties using [enrichers](Enrichers). Add `{Properties:j}` to the output template to include additional context information.
 [See Serilog documentation](https://github.com/serilog/serilog/wiki/Configuration-Basics#output-templates).
 
 #### Minimum level

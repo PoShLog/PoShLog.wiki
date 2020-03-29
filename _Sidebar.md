@@ -1,27 +1,55 @@
-[**Home**](https://github.com/TomasBouda/PoShLog/wiki)
+[**Home**](Home)
 
-[**Getting Started**](https://github.com/TomasBouda/PoShLog/wiki/Getting-started)
+[**Getting Started**](Getting-started)
 
-[**Usage**](https://github.com/TomasBouda/PoShLog/wiki/Usage)
+[**Usage**](Usage)
 
-[**Cmdlets**](https://github.com/TomasBouda/PoShLog/wiki/Cmdlets)
+[**Cmdlets**](Cmdlets)
 
   **Core**
 
-   [**New-Logger**](https://github.com/TomasBouda/PoShLog/wiki/New-Logger)
+   [**New-Logger**](New-Logger)
 
-   [**Start-Logger**](https://github.com/TomasBouda/PoShLog/wiki/Start-Logger)
+   [**Start-Logger**](Start-Logger)
 
-   [**Set-MinimumLevel**](https://github.com/TomasBouda/PoShLog/wiki/Set-MinimumLevel)
+   [**Set-MinimumLevel**](Set-MinimumLevel)
 
-   [**Close-Logger**](https://github.com/TomasBouda/PoShLog/wiki/Close-Logger)
+   [**Close-Logger**](Close-Logger)
 
   **LevelSwitch**
 
-   [**New-LevelSwitch**](https://github.com/TomasBouda/PoShLog/wiki/New-LevelSwitch)
+   [**New-LevelSwitch**](New-LevelSwitch)
 
-   [**Set-LevelSwitch**](https://github.com/TomasBouda/PoShLog/wiki/Set-LevelSwitch)
+   [**Set-LevelSwitch**](Set-LevelSwitch)
 
-  [**Sinks**](https://github.com/TomasBouda/PoShLog/wiki/Sinks)
+  [**Sinks**](Sinks)
 
-   [**Add-SinkConsole**](https://github.com/TomasBouda/PoShLog/wiki/Add-SinkConsole)
+   [**Add-SinkConsole**](Add-SinkConsole)
+
+   [**Add-SinkFile**](Add-SinkFile)
+
+   [**Add-SinkExceptionless**](Add-SinkExceptionless)
+
+  [**Enrichers**](Enrichers)
+
+   [**Add-EnrichWithEnvironment**](Add-EnrichWithEnvironment)
+
+   [**Add-EnrichWithExceptionDetails**](Add-EnrichWithExceptionDetails)
+
+   [**Add-EnrichWithProcessId**](Add-EnrichWithProcessId)
+
+   [**Add-EnrichWithProcessName**](Add-EnrichWithProcessName)
+
+  [**Write**](Write)
+
+   [**Write-VerboseLog**](Write-VerboseLog)
+
+   [**Write-DebugLog**](Write-DebugLog)
+
+   [**Write-InfoLog**](Write-InfoLog)
+
+   [**Write-WarningLog**](Write-WarningLog)
+
+   [**Write-ErrorLog**](Write-ErrorLog)
+
+   [**Write-FatalLog**](Write-FatalLog)
