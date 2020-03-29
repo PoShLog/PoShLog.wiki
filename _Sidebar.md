@@ -4,6 +4,8 @@
 
 [**Usage**](Usage)
 
+[**Extensions**](Extension-modules)
+
 [**Cmdlets**](Cmdlets)
 
   **Core**
