@@ -1,2 +1,4 @@
-PoShLog is extensible just like Serilog. In order to add more cmdlets, you can install following modules.
+PoShLog is extensible just like Serilog. In order to add more cmdlets, you can install following modules:
 
+* [**PoShLog.Enrichers**](https://github.com/PoShLog/PoShLog.Enrichers) - Contains lot of helpful enricher methods, useful when enriching log messages with more properties.
+* [**PoShLog.Sinks.Exceptionless**](https://github.com/PoShLog/PoShLog.Sinks.Exceptionless) - Contains sink that publishes log messages to [Exceptionless.com](https://exceptionless.com/)
