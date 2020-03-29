@@ -70,6 +70,15 @@ Instance of LoggerConfiguration
 
 The minimum level for events passed through the sink. Ignored when LevelSwitch is specified. You can use `-RestrictedToMinimumLevel` to see only higher log level messages in console.
 
+Following values are allowed:
+
+* Verbose
+* Debug
+* Information
+* Warning
+* Error
+* Fatal
+
 |||
 |-|-|
 | Type: | LogEventLevel |
