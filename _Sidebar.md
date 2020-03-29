@@ -32,14 +32,6 @@
 
   [**Enrichers**](Enrichers)
 
-   [**Add-EnrichWithEnvironment**](Add-EnrichWithEnvironment)
-
-   [**Add-EnrichWithExceptionDetails**](Add-EnrichWithExceptionDetails)
-
-   [**Add-EnrichWithProcessId**](Add-EnrichWithProcessId)
-
-   [**Add-EnrichWithProcessName**](Add-EnrichWithProcessName)
-
   [**Write**](Write)
 
    [**Write-VerboseLog**](Write-VerboseLog)
