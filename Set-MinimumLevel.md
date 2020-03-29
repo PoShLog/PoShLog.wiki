@@ -65,7 +65,7 @@ New-Logger |
     Start-Logger
 ```
 
-Using this `$levelSwitch` variable we can then change current minimum logging level anywhere in following code. See also [[New-LevelSwitch|New-LevelSwitch#examples]]
+Using this `$levelSwitch` variable we can then change current minimum logging level anywhere in following code. See also [New-LevelSwitch](New-LevelSwitch#examples)
 
 ## Parameters
 
