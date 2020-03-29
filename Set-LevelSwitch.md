@@ -15,13 +15,13 @@ Cmdlet is used to change minimum logging level of given switch at runtime.
 
 ## Examples
 
-Let's assume we created level switch at minimum level `Verbose` using [[`New-LevelSwitch`|New-LevelSwitch]] cmdlet:
+Let's assume we created level switch at minimum level `Verbose` using [`New-LevelSwitch`](New-LevelSwitch) cmdlet:
 
 ```ps1
 $levelSwitch = New-LevelSwitch -MinimumLevel Verbose
 ```
 
-and we used `$levelSwitch` variable in logger setup(see [[New-Logger|New-Logger]] and [[Set-MinimumLevel `-ControlledBy` parameter|Set-MinimumLevel#-controlledby]]):
+and we used `$levelSwitch` variable in logger setup(see [[New-Logger|New-Logger]] and [Set-MinimumLevel `-ControlledBy` parameter](Set-MinimumLevel#-controlledby)):
 
 ```ps1
 New-Logger |
@@ -56,7 +56,7 @@ You can see, that after changing minimum level to `Debug`, `Verbose` event messa
 
 ##### `-LevelSwitch`
 
-Instance of LoggingLevelSwitch to change. You can create instance of LoggingLevelSwitch using cmdlet [[`New-LevelSwitch`|New-LevelSwitch]].
+Instance of LoggingLevelSwitch to change. You can create instance of LoggingLevelSwitch using cmdlet [`New-LevelSwitch`](New-LevelSwitch).
 
 |||
 |-|-|

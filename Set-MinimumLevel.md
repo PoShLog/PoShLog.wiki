@@ -49,13 +49,13 @@ You can see that `Verbose` and `Debug` messages are not gnerated.
 
 **Example 2: Set logger minimum log level controled by level switch**
 
-Let's assume we created level switch at minimum level `Verbose` using [[`New-LevelSwitch`|New-LevelSwitch]] cmdlet:
+Let's assume we created level switch at minimum level `Verbose` using [`New-LevelSwitch`](New-LevelSwitch) cmdlet:
 
 ```ps1
 $levelSwitch = New-LevelSwitch -MinimumLevel Verbose
 ```
 
-we can now use `$levelSwitch` variable in logger setup(see [[New-Logger|New-Logger]] ):
+we can now use `$levelSwitch` variable in logger setup(see [New-Logger](New-Logger) ):
 
 ```ps1
 New-Logger |
@@ -104,7 +104,7 @@ Following values are allowed:
 
 ##### `-ControlledBy`
 
-Instance of LoggingLevelSwitch. This parameter is used to change logging level at runtime. You can create instance of LoggingLevelSwitch using cmdlet [`New-LevelSwitch`](https://github.com/TomasBouda/PoShLog/wiki/New-LevelSwitch).
+Instance of LoggingLevelSwitch. This parameter is used to change logging level at runtime. You can create instance of LoggingLevelSwitch using cmdlet [`New-LevelSwitch`](New-LevelSwitch).
 
 |||
 |-|-|

@@ -43,7 +43,7 @@ Write-DebugLog 'Debug message that gets logged'
 
 Outputs:
 
-```
+```txt
 [17:08:15 VRB] Verbose message that gets logged
 [17:08:15 DBG] Debug message that gets logged
 ```
