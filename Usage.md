@@ -36,7 +36,7 @@ Close-Logger
 
 In order to get maximum functionality from PoShLog, start configuring logger with [`New-Logger`](New-Logger) cmdlet. This allows you to setup logger using pipeline - very similar approach to C# fluent API. You can add as many sinks as you want, you can add enrichements and set initial minimum level. Checkout these cmdlets to learn more information: [`New-Logger`](New-Logger), [`Add-SinkFile`](Add-SinkFile), [`Add-SinkConsole`](Add-SinkConsole), [`Start-Logger`](Start-Logger).
 
-##### Example 2: Log into file `C:\Data\my_awesome-*.log` with rolling(*every day new file*) and console at minimum level `Verbose`
+##### Example 2: Log into file `C:\Data\my_awesome-*.log` with rolling(*every day new file*) and console, both at minimum level `Verbose`
 
 ```ps1
 Import-Module PoShLog
