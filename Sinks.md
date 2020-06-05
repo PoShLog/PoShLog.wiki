@@ -11,4 +11,4 @@ You can see all Serilog(C# library, PoShLog is built upon) sinks [here](https://
 
 **`These sinks must be installed separately! See each cmdlet documentation for more information.`**
 
-* [**Add-SinkExceptionless**](#) TODO
+* [**Add-SinkExceptionless**](Add-SinkExceptionless)
