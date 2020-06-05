@@ -95,7 +95,7 @@ In this example we can see, that debug and higher messages will be written into 
 ```ps1
 New-Logger |
     Set-MinimumLevel -Value Debug |
-        Add-SinkFile -Path 'log.txt'
+    Add-SinkFile -Path 'log.txt' |
     Add-SinkConsole -RestrictedToMinimumLevel Information  |
     Start-Logger
 ```
