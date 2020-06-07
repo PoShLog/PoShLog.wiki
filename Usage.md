@@ -102,7 +102,7 @@ New-Logger |
 
 ## Write messages
 
-Logging is all about writing event messages. PoShLog offers 6 levels of messages: `Verbose`, `Debug`, `Information`, `Warning`, `Error`, `Fatal`. That's 6 cmdlets: `Write-VerboseLog`, `Write-DebugLog`, `Write-InfoLog`, `Write-WarningLog`, `Write-ErrorLog`, `Write-FatalLog`. It's up to you to decide where to place them in your code and what level to choose. You can decide later which messages are generated or not, dependant on their level using `Set-MinimumLevel` or 'Set-LevelSwitch'.
+Logging is all about writing event messages. PoShLog offers 6 levels of messages: `Verbose`, `Debug`, `Information`, `Warning`, `Error`, `Fatal`. That's 6 cmdlets: `Write-VerboseLog`, `Write-DebugLog`, `Write-InfoLog`, `Write-WarningLog`, `Write-ErrorLog`, `Write-FatalLog`. It's up to you to decide where to place them in your code and what level to choose. You can decide later which messages are generated or not, dependant on their level using [`Set-MinimumLevel`](Set-MinimumLevel) or [`Set-LevelSwitch`](Set-LevelSwitch).
 
 ##### Example 5: Write all levels of messages into console
 
