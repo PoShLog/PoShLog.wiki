@@ -26,7 +26,7 @@ Sets current minimum level of logger configuration, below which no events should
 
 ```ps1
 New-Logger |
-    Set-MinimumLevel -Value Information |
+    Set-MinimumLevel -Value Verbose |
     Add-SinkConsole
     Start-Logger
 ```
