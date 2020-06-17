@@ -16,7 +16,7 @@ Add-SinkConsole
 
 ## Description
 
-Whenever you want to log into console, you should use this cmdlet.
+Use this cmdlet if you want your log event messages appear in console host. **Keep in mind that Console sink writes to `Success` *(1 or stdout)* and `Error` *(2 or stderr)* streams only**.
 
 ## Examples
 
