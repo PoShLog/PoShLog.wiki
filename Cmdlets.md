@@ -18,16 +18,16 @@
 * **[[Add-SinkPowerShell|Add-SinkPowerShell]]** - Writes log events into PowerShell streams
 * **[[Add-SinkFile|Add-SinkFile]]** - Write log events to the specified file
 * **[[Add-SinkExceptionless|Add-SinkExceptionless]]** - Write log events into [exceptionless.com](https://exceptionless.com/) **`EXTENSION`**
-* **[[Add-SinkEventLog|Add-SinkEventLog]]** - Write log events into Windows Event Log
+* **[[Add-SinkEventLog|Add-SinkEventLog]]** - Write log events into Windows Event Log **`EXTENSION`**
 
 ## Enrichment cmdlets
 
 * **[[Add-EnrichWithErrorRecord|Add-EnrichWithErrorRecord]]** - Enriches log events with ErrorRecord property if available
 * **[[Add-EnrichWithProperty|Add-EnrichWithProperty]]** - Enriches log events with custom property
-* **[[Add-EnrichWithEnvironment|Add-EnrichWithEnvironment]]** - Enriches events with information from the process environment
-* **[[Add-EnrichWithExceptionDetails|Add-EnrichWithExceptionDetails]]** - Adds additional structured properties from exceptions into log events
-* **[[Add-EnrichWithProcessId|Add-EnrichWithProcessId]]** - Enriches log events with current process id
-* **[[Add-EnrichWithProcessName|Add-EnrichWithProcessName]]** - Enriches log events with current process name
+* **[[Add-EnrichWithEnvironment|Add-EnrichWithEnvironment]]** - Enriches events with information from the process environment **`EXTENSION`**
+* **[[Add-EnrichWithExceptionDetails|Add-EnrichWithExceptionDetails]]** - Adds additional structured properties from exceptions into log events **`EXTENSION`**
+* **[[Add-EnrichWithProcessId|Add-EnrichWithProcessId]]** - Enriches log events with current process id **`EXTENSION`**
+* **[[Add-EnrichWithProcessName|Add-EnrichWithProcessName]]** - Enriches log events with current process name **`EXTENSION`**
 
 ## Write cmdlets
 
