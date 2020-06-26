@@ -2,3 +2,4 @@ PoShLog is extensible just like Serilog. In order to add more cmdlets, you can i
 
 * [**PoShLog.Enrichers**](https://github.com/PoShLog/PoShLog.Enrichers) - Contains lot of helpful enricher methods, useful when enriching log messages with more properties.
 * [**PoShLog.Sinks.Exceptionless**](https://github.com/PoShLog/PoShLog.Sinks.Exceptionless) - Contains sink that publishes log messages to [Exceptionless.com](https://exceptionless.com/).
+* [**PoShLog.Sinks.EventLog**](https://github.com/PoShLog/PoShLog.Sinks.EventLog) - Contains sink that publishes log messages to Windows Event Log
