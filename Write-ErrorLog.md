@@ -1,6 +1,6 @@
 # Write-ErrorLog
 
-Writes Error log message
+Writes `Error` log message
 
 ```ps1
 Write-ErrorLog 
