@@ -5,16 +5,17 @@ Creates instance of LoggingLevelSwitch that dynamically controls logging level
 ```ps1
 New-LevelSwitch
     [[-MinimumLevel] <LogEventLevel>]
+    [-ToPreference]
     [<CommonParameters>]
 ```
 
 ## Description
 
-Creates logging level switch that can dynamically controll logging level, below which no events should be generated.
+Creates logging level switch that can dynamically control minimum logging level, below which no events should be generated.
 
 ## Examples
 
-**Example 1: Level switch with initial Verbose logging level**
+##### Example 1: Level switch with initial `Verbose` logging level
 
 ```ps1
 $levelSwitch = New-LevelSwitch -MinimumLevel Verbose
@@ -50,7 +51,7 @@ Outputs:
 
 ## Parameters
 
-`-MinimumLevel`
+##### `-MinimumLevel`
 
 Sets current minimum level, below which no events should be generated
 
@@ -59,5 +60,17 @@ Sets current minimum level, below which no events should be generated
 | Type: | LogEventLevel |
 | Position: | Named |
 | Default value: | Information |
+| Accept pipeline input: | False |
+| Accept wildcard characters: | False |
+
+##### `-ToPreference`
+
+Set to propagate desired minimum level to PowerShell [preference variables](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_preference_variables?view=powershell-7).
+
+|||
+|-|-|
+| Type: | SwitchParameter |
+| Position: | Named |
+| Default value: | False |
 | Accept pipeline input: | False |
 | Accept wildcard characters: | False |

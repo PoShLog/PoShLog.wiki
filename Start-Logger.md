@@ -12,18 +12,21 @@ Start-Logger
 Start-Logger
     [-MinimumLevel <LogEventLevel>]
     [-Console]
+    [-PowerShell]
     [-FilePath <string>]
     [-FileRollingInterval <RollingInterval>]
+    [-SetAsDefault]
+    [-PassThru]
     [<CommonParameters>]
 ```
 
 ## Description
 
-Starts logging. This cmdlet is crucial for leveraging all functinalities of Serilog logger. Without this cmdlet, `Write-*Log` cmdlets will still work but with basic functionality and they will only log messages  into conosle host.
+Starts logging. This cmdlet is crucial for leveraging all functionalities of Serilog logger. Without this cmdlet, `Write-*Log` cmdlets won't provide any output.
 
 ## Examples
 
-##### Example 1: Setup logger that logs into `'C:\Logs\test.log'` and console host - short verion
+##### Example 1: Setup logger that logs into `'C:\Logs\test.log'` and console host - short version
 
 ```ps1
 Start-Logger -FilePath 'C:\Logs\test.log' -Console
@@ -48,9 +51,9 @@ New-Logger |
     Start-Logger
 ```
 
-##### Example 4: Setup logger that logs into console host only - short verion
+##### Example 4: Setup logger that logs into PowerShell only - short version
 
-Note that if you don't specify any sink (`-Console` or `-FilePath 'C:\Log\...'`), console sink is cretated by default.
+Note that if you don't specify any sink (`-Console`, `-PowerShell` or `-FilePath 'C:\Log\...'`), powershell sink is created by default.
 
 ```ps1
 Start-Logger
@@ -93,7 +96,19 @@ Following values are allowed:
 
 ##### `-Console`
 
-Setups console sink. All event messages will be writen to console host.
+Setups console sink. All event messages will be written to console host. This is shortcut for `Add-SinkConsole`.
+
+|||
+|-|-|
+| Type: | SwitchParameter |
+| Position: | Named |
+| Default value: | False |
+| Accept pipeline input: | False |
+| Accept wildcard characters: | False |
+
+##### `-PowerShell`
+
+Setups PowerShell sink. All event messages will be written to PowerShell streams. This is shortcut for `Add-SinkPowerShell`.
 
 |||
 |-|-|
@@ -105,7 +120,7 @@ Setups console sink. All event messages will be writen to console host.
 
 ##### `-FilePath`
 
-Setups File sink at given path. All messages will be written to given file path.
+Setups File sink at given path. All messages will be written to given file path. This is shortcut for `Add-SinkFile`.
 
 |||
 |-|-|
@@ -133,5 +148,29 @@ Following values are allowed:
 | Type: | RollingInterval |
 | Position: | Named |
 | Default value: | Infinite |
+| Accept pipeline input: | False |
+| Accept wildcard characters: | False |
+
+##### `-PassThru`
+
+Sets to output created instance of Serilog.Logger into pipeline. This parameter is useful when you want to create more loggers.
+
+|||
+|-|-|
+| Type: | SwitchParameter |
+| Position: | Named |
+| Default value: | False |
+| Accept pipeline input: | False |
+| Accept wildcard characters: | False |
+
+##### `-SetAsDefault`
+
+Assigns created and outputted logger into static static property [Serilog.Log]::Logger that can be then used globally. Works only together with `-PassThru` parameter.
+
+|||
+|-|-|
+| Type: | SwitchParameter |
+| Position: | Named |
+| Default value: | False |
 | Accept pipeline input: | False |
 | Accept wildcard characters: | False |

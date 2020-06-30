@@ -40,7 +40,7 @@ Congratulations, you have successfully installed PoShLog logging module :rocket:
 
 ### Preview [![psgallery](https://img.shields.io/powershellgallery/v/poshlog.svg?include_prereleases)](https://www.powershellgallery.com/packages/PoShLog/)
 
-In case you would like to install **non stable** preview version, run following(*requires PS 7+*):
+In case you would like to install **non stable** preview version, run following(*Requires [PowerShellGet](https://www.powershellgallery.com/packages/PowerShellGet) 2.0+. If you are having trouble updating PowerShellGet, check [this post](https://www.locktar.nl/programming/powershell/upgrading-powershellget-to-the-latest-version/).*):
 
 ```ps1
 Install-Module -Name PoShLog -AllowPrerelease

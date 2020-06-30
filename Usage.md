@@ -1,10 +1,10 @@
 ## Quick info
 
-In order to log, you would want to set minimum level, below which no events should be generated, add locations(sinks) where to write event messages, eventualy add message enrichements.
+In order to log, you would want to set minimum level, below which no events should be generated, add locations(sinks) where to write event messages, eventually add message [enrichements](Enrichers).
 
 ## Sinks
 
-Firts thing, you need to understand are sinks. Sinks are basically locations where we want to log our event messages. So for example, we have file sink, that logs into file, console sink that outputs into console host and so on. Here are [supported sinks](Sinks).
+First thing, you need to understand are sinks. Sinks are basically locations where we want to log our event messages. So for example, we have file sink, that logs into file, console sink that outputs into console host and so on. Here are [supported sinks](Sinks).
 You can see all Serilog(C# library, PoShLog is built upon) sinks [here](https://github.com/serilog/serilog/wiki/Provided-Sinks), but keep in mind, that at this moment PoShLog supports just few of them. If you would like to implement sink into PoShLog, please raise an [issue](https://github.com/TomasBouda/PoShLog/issues).
 
 ## Starting logger
@@ -24,7 +24,7 @@ Import-Module PoShLog
 Start-Logger -FilePath 'C:\Data\my_awesome.log' -Console
 
 Write-InfoLog 'Hurrray, my first log message'
-Write-ErrorLog 'Oops, error occuered!'
+Write-ErrorLog 'Oops, error occurred!'
 
 # Don't forget to close the logger
 Close-Logger
@@ -86,7 +86,7 @@ See all log event levels [here](Log-event-levels).
 
 #### Overriding minimum level per sink
 
-Every provided sink supports `-RestrictedToMinimumLevel` parameter. This parameter is usefull in cases you want to wirte detailed logs in one location but less detailed in another. **Keep in mind that minimum level for sink can only be raised.** Lets see example.
+Every provided sink supports `-RestrictedToMinimumLevel` parameter. This parameter is useful in cases you want to write detailed logs in one location but less detailed in another. **Keep in mind that minimum level for sink can only be raised.** Lets see example.
 
 ##### Example 4: Overriding minimum log level for Console sink
 

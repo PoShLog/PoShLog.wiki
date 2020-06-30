@@ -13,7 +13,7 @@ You should use this cmdlet at the end of every logging session to properly dispo
 
 ## Examples
 
-**Example 1: Close logger**
+##### Example 1: Close logger
 
 ```ps1
 Close-Logger

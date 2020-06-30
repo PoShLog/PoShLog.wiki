@@ -16,7 +16,7 @@ Add-SinkConsole
 
 ## Description
 
-Use this cmdlet if you want your log event messages appear in console host. **Keep in mind that Console sink writes to `Success` *(1 or stdout)* and `Error` *(2 or stderr)* streams only and `Error` stream is used only when `-StandardErrorFromLevel` parameter is present.**
+Use this cmdlet if you want your log event messages appear in console host. **Keep in mind that Console sink writes to `Success` *(1 or stdout)* and `Error` *(2 or stderr)* streams only and `Error` stream is used only when `-StandardErrorFromLevel` parameter is present.** If you want to write log message into powershell streams use [`Add-SinkPowerShell`](Add-SinkPowerShell) instead.
 
 ## Examples
 

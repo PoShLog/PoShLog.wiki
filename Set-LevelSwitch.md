@@ -6,6 +6,8 @@ Sets minimum level of given level switch.
 Set-LevelSwitch
     [-LevelSwitch] <LoggingLevelSwitch>
     [-MinimumLevel] <LogEventLevel>
+    [-ToPreference]
+    [-PassThru]
     [<CommonParameters>]
 ```
 
@@ -50,7 +52,7 @@ Outputs:
 [17:08:16 DBG] Debug message that gets logged
 ```
 
-You can see, that after changing minimum level to `Debug`, `Verbose` event messages are no logner generated.
+You can see, that after changing minimum level to `Debug`, `Verbose` event messages are no longer generated.
 
 ## Parameters
 
@@ -84,5 +86,29 @@ Following values are allowed:
 | Type: | LogEventLevel |
 | Position: | Named |
 | Default value: | Information |
+| Accept pipeline input: | False |
+| Accept wildcard characters: | False |
+
+##### `-ToPreference`
+
+Set to propagate desired minimum level to PowerShell [preference variables](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_preference_variables?view=powershell-7).
+
+|||
+|-|-|
+| Type: | SwitchParameter |
+| Position: | Named |
+| Default value: | False |
+| Accept pipeline input: | False |
+| Accept wildcard characters: | False |
+
+##### `-PassThru`
+
+Sets to output created instance of `Serilog.Core.LoggingLevelSwitch` into pipeline.
+
+|||
+|-|-|
+| Type: | SwitchParameter |
+| Position: | Named |
+| Default value: | False |
 | Accept pipeline input: | False |
 | Accept wildcard characters: | False |

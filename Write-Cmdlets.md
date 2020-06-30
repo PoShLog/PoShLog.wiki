@@ -1,6 +1,6 @@
 * [**Write-VerboseLog**](Write-VerboseLog)
 * [**Write-DebugLog**](Write-DebugLog)
-* [**Write-InfoLog**](Write-InfoLog)
+* [**Write-InformationLog**](Write-InfoLog)
 * [**Write-WarningLog**](Write-WarningLog)
 * [**Write-ErrorLog**](Write-ErrorLog)
 * [**Write-FatalLog**](Write-FatalLog)

@@ -4,26 +4,47 @@ Writes log events into file
 
 ```ps1
 Add-SinkFile
-    [-LoggerConfig] <LoggerConfiguration>
-    [-Path] <string>
-    [[-RestrictedToMinimumLevel] <LogEventLevel>]
-    [[-OutputTemplate] <string>]
-    [[-FormatProvider] <IFormatProvider>]
-    [[-FileSizeLimitBytes] <long>]
-    [[-LevelSwitch] <LoggingLevelSwitch>]
-    [[-FlushToDiskInterval] <timespan>]
-    [[-RollingInterval] <RollingInterval>]
-    [[-RetainedFileCountLimit] <int>]
-    [[-Encoding] <Encoding>]
+    -LoggerConfig <LoggerConfiguration>
+    -Path <string>
+    [-RestrictedToMinimumLevel <LogEventLevel>]
+    [-OutputTemplate <string>]
+    [-FormatProvider <IFormatProvider>]
+    [-FileSizeLimitBytes <long>]
+    [-LevelSwitch <LoggingLevelSwitch>]
     [-Buffered]
     [-Shared]
+    [-FlushToDiskInterval <timespan>]
+    [-RollingInterval <RollingInterval>]
     [-RollOnFileSizeLimit]
-    [<CommonParameters>]
+    [-RetainedFileCountLimit <int>]
+    [-Encoding <Encoding>]
+    [-Hooks <FileLifecycleHooks>]
+    [<CommonParameters>
+```
+
+```ps1
+Add-SinkFile
+    -LoggerConfig <LoggerConfiguration>
+    -Path <string>
+    -Formatter <ITextFormatter>
+    [-RestrictedToMinimumLevel <LogEventLevel>]
+    [-OutputTemplate <string>]
+    [-FileSizeLimitBytes <long>]
+    [-LevelSwitch <LoggingLevelSwitch>]
+    [-Buffered]
+    [-Shared]
+    [-FlushToDiskInterval <timespan>]
+    [-RollingInterval <RollingInterval>]
+    [-RollOnFileSizeLimit]
+    [-RetainedFileCountLimit <int>]
+    [-Encoding <Encoding>]
+    [-Hooks <FileLifecycleHooks>]
+    [<CommonParameters>
 ```
 
 ## Description
 
-Allows you to log event messages in given file.
+Allows you to log event messages into file.
 
 ## Examples
 
@@ -67,6 +88,22 @@ System.Management.Automation.ItemNotFoundException: Cannot find path 'C:\somefil
  {}
 ```
 
+##### Example 4: Json Formatting
+
+```ps1
+New-Logger |
+    Set-MinimumLevel -Value Verbose -ToPreference |
+    Add-SinkFile -Path 'C:\test.log' -Formatter (Get-JsonFormatter) |
+    Add-SinkPowerShell  |
+    Start-Logger
+```
+
+Example otput:
+
+```json
+{"Timestamp":"2020-06-26T21:14:14.5715884+02:00","Level":"Fatal","MessageTemplate":"Test fatal message"}
+```
+
 ## Parameters
 
 ##### `-LoggerConfig`
@@ -90,6 +127,18 @@ Path to the file.
 | Type: | string |
 | Position: | Named |
 | Default value: | None |
+| Accept pipeline input: | False |
+| Accept wildcard characters: | False |
+
+##### `-Formatter`
+
+A formatter, such as JsonFormatter(See [`Get-JsonFormatter`](Get-JsonFormatter)), to convert the log events into text for the file. If control of regular text formatting is required, use Default parameter set.
+
+|||
+|-|-|
+| Type: | Serilog.Formatting.ITextFormatter |
+| Position: | Named |
+| Default value: | $null |
 | Accept pipeline input: | False |
 | Accept wildcard characters: | False |
 
@@ -144,7 +193,7 @@ The approximate maximum size, in bytes, to which a log file will be allowed to g
 
 |||
 |-|-|
-| Type: | Nullable[long |
+| Type: | Nullable[long] |
 | Position: | Named |
 | Default value: | 1073741824 |
 | Accept pipeline input: | False |
@@ -250,6 +299,18 @@ Character encoding used to write the text file. The default is UTF-8 without BOM
 |||
 |-|-|
 | Type: | System.Text.Encoding |
+| Position: | Named |
+| Default value: | $null |
+| Accept pipeline input: | False |
+| Accept wildcard characters: | False |
+
+##### `-Hooks`
+
+Optionally enables hooking into log file lifecycle events.
+
+|||
+|-|-|
+| Type: | Serilog.Sinks.File.FileLifecycleHooks |
 | Position: | Named |
 | Default value: | $null |
 | Accept pipeline input: | False |
