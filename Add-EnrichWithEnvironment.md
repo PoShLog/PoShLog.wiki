@@ -1,4 +1,12 @@
-# Add-EnrichWithEnvironment
+### Dependencies
+
+This cmdlet requires extension module [PoShLog.Enrichers](https://github.com/PoShLog/PoShLog.Enrichers) to be installed.
+
+```ps1
+Install-Module PoShLog.Enrichers
+```
+
+# Add-EnrichWithEnvironment [![Dependency](https://img.shields.io/badge/PoShLog.Enrichers-v1.0.0%2B-orange)](https://github.com/PoShLog/PoShLog.Enrichers)
 
 Enriches events with information from the process environment
 

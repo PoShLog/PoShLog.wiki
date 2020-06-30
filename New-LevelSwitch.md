@@ -1,4 +1,4 @@
-# New-LevelSwitch
+# New-LevelSwitch ![](https://img.shields.io/badge/PoShLog-v1.0.0%2B-blue)
 
 Creates instance of LoggingLevelSwitch that dynamically controls logging level
 

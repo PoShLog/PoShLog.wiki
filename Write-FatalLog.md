@@ -1,4 +1,4 @@
-# Write-FatalLog
+# Write-FatalLog ![](https://img.shields.io/badge/PoShLog-v1.0.0%2B-blue)
 
 Writes `Fatal` log message
 

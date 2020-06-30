@@ -1,4 +1,4 @@
-# Write-ErrorLog
+# Write-ErrorLog ![](https://img.shields.io/badge/PoShLog-v1.0.0%2B-blue)
 
 Writes `Error` log message
 

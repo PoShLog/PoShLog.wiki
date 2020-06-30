@@ -1,4 +1,4 @@
-# Write-DebugLog
+# Write-DebugLog ![](https://img.shields.io/badge/PoShLog-v1.0.0%2B-blue)
 
 Writes `Debug` log message
 

@@ -1,4 +1,4 @@
-# Close-Logger
+# Close-Logger ![](https://img.shields.io/badge/PoShLog-v1.0.0%2B-blue)
 
 Resets Logger to the default and disposes the original if possible.
 

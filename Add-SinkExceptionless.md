@@ -6,7 +6,7 @@ This cmdlet requires extension module [PoShLog.Sinks.Exceptionless](https://gith
 Install-Module PoShLog.Sinks.Exceptionless
 ```
 
-# Add-SinkExceptionless
+# Add-SinkExceptionless [![](https://img.shields.io/badge/PoShLog.Sinks.Exceptionless-v1.0.0%2B-orange)](https://github.com/PoShLog/PoShLog.Sinks.Exceptionless)
 
 Writes log events into [Exceptionless.com](https://exceptionless.com)
 

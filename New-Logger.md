@@ -1,4 +1,4 @@
-# New-Logger
+# New-Logger ![](https://img.shields.io/badge/PoShLog-v1.0.0%2B-blue)
 
 Creates instance of serilog logger configuration
 

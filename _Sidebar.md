@@ -28,11 +28,25 @@
 
    [**Add-SinkConsole**](Add-SinkConsole)
 
+   [**Add-SinkPowerShell**](Add-SinkPowerShell)
+
    [**Add-SinkFile**](Add-SinkFile)
 
    [**Add-SinkExceptionless**](Add-SinkExceptionless)
 
   [**Enrichers**](Enrichers)
+
+   [**Add-EnrichWithErrorRecord**](Add-EnrichWithErrorRecord)
+
+   [**Add-EnrichWithProperty**](Add-EnrichWithProperty)
+
+   [**Add-EnrichWithEnvironment**](Add-EnrichWithEnvironment)
+
+   [**Add-EnrichWithExceptionDetails**](Add-EnrichWithExceptionDetails)
+
+   [**Add-EnrichWithProcessId**](Add-EnrichWithProcessId)
+
+   [**Add-EnrichWithProcessName**](Add-EnrichWithProcessName)
 
   [**Write**](Write)
 

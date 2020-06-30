@@ -1,4 +1,4 @@
-# Set-MinimumLevel
+# Set-MinimumLevel ![](https://img.shields.io/badge/PoShLog-v1.0.0%2B-blue)
 
 Sets current minimum level of logger configuration
 

@@ -1,4 +1,12 @@
-# Add-EnrichWithProcessName
+### Dependencies
+
+This cmdlet requires extension module [PoShLog.Enrichers](https://github.com/PoShLog/PoShLog.Enrichers) to be installed.
+
+```ps1
+Install-Module PoShLog.Enrichers
+```
+
+# Add-EnrichWithProcessName [![Dependency](https://img.shields.io/badge/PoShLog.Enrichers-v1.0.0%2B-orange)](https://github.com/PoShLog/PoShLog.Enrichers)
 
 Enriches log events with current process name
 

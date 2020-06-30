@@ -1,4 +1,4 @@
-# Start-Logger
+# Start-Logger ![](https://img.shields.io/badge/PoShLog-v1.0.0%2B-blue)
 
 Creates new instance of logger, that writes to configured sinks.
 

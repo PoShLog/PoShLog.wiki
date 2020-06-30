@@ -1,4 +1,12 @@
-# Add-EnrichWithExceptionDetails
+### Dependencies
+
+This cmdlet requires extension module [PoShLog.Enrichers](https://github.com/PoShLog/PoShLog.Enrichers) to be installed.
+
+```ps1
+Install-Module PoShLog.Enrichers
+```
+
+# Add-EnrichWithExceptionDetails [![Dependency](https://img.shields.io/badge/PoShLog.Enrichers-v1.0.0%2B-orange)](https://github.com/PoShLog/PoShLog.Enrichers)
 
 Automatically adds additional structured properties from exceptions into log events
 

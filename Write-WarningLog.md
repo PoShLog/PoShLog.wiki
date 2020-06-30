@@ -1,4 +1,4 @@
-# Write-WarningLog
+# Write-WarningLog ![](https://img.shields.io/badge/PoShLog-v1.0.0%2B-blue)
 
 Writes `Warning` log message
 

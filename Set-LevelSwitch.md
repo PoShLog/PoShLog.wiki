@@ -1,4 +1,4 @@
-# Set-LevelSwitch
+# Set-LevelSwitch ![](https://img.shields.io/badge/PoShLog-v1.0.0%2B-blue)
 
 Sets minimum level of given level switch.
 
