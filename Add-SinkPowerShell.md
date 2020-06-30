@@ -1,4 +1,4 @@
-# Add-SinkPowerShell ![](https://img.shields.io/badge/PoShLog-v1.0.0%2B-blue)
+# Add-SinkPowerShell ![](https://img.shields.io/badge/PoShLog-v2.1.0%2B-blue)
 
 Writes log events to powershell console host
 
