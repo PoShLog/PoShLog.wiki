@@ -66,7 +66,7 @@ try{
     throw 'error'
 }
 catch{
-    Write-InformationLog 'Error occurred while doing some business! {SomeNumber}' -ErrorRecord $_ -PropertyValues 123
+    Write-InfoLog 'Error occurred while doing some business! {SomeNumber}' -ErrorRecord $_ -PropertyValues 123
 }
 ```
 
