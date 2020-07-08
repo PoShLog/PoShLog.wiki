@@ -34,6 +34,8 @@
 
    [**Add-SinkExceptionless**](Add-SinkExceptionless)
 
+   [**Add-SinkEventLog**](Add-SinkEventLog)
+
   [**Enrichers**](Enrichers)
 
    [**Add-EnrichWithErrorRecord**](Add-EnrichWithErrorRecord)
