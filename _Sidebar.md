@@ -1,65 +1,88 @@
-[**Home**](Home)
 
-[**Getting Started**](Getting-started)
+[Home](Home)
 
-[**Usage**](Usage)
+[Getting Started](Getting-started)
 
-[**Extensions**](Extension-modules)
+[Usage](Usage)
 
-[**Cmdlets**](Cmdlets)
+[Extensions](Extension-modules)
 
-  **Core**
+[Cmdlets](Cmdlets)
 
-   [**New-Logger**](New-Logger)
+<details>
+<summary>Core</summary>
+<p>
 
-   [**Start-Logger**](Start-Logger)
+[`New-Logger`](New-Logger)
 
-   [**Set-MinimumLevel**](Set-MinimumLevel)
+[`Start-Logger`](Start-Logger)
 
-   [**Close-Logger**](Close-Logger)
+[`Set-MinimumLevel`](Set-MinimumLevel)
 
-  **LevelSwitch**
+[`Close-Logger`](Close-Logger)
+</p>
+</details>
 
-   [**New-LevelSwitch**](New-LevelSwitch)
+<details>
+<summary>LevelSwitch</summary>
+<p>
 
-   [**Set-LevelSwitch**](Set-LevelSwitch)
+[`New-LevelSwitch`](New-LevelSwitch)
 
-  [**Sinks**](Sinks)
+[`Set-LevelSwitch`](Set-LevelSwitch)
+</p>
+</details>
 
-   [**Add-SinkConsole**](Add-SinkConsole)
+<details>
+<summary>Sinks</summary>
+<p>
 
-   [**Add-SinkPowerShell**](Add-SinkPowerShell)
+[`Add-SinkConsole`](Add-SinkConsole)
 
-   [**Add-SinkFile**](Add-SinkFile)
+[`Add-SinkPowerShell`](Add-SinkPowerShell)
 
-   [**Add-SinkExceptionless**](Add-SinkExceptionless)
+[`Add-SinkFile`](Add-SinkFile)
 
-   [**Add-SinkEventLog**](Add-SinkEventLog)
+[`Add-SinkExceptionless`](Add-SinkExceptionless)
 
-  [**Enrichers**](Enrichers)
+[`Add-SinkEventLog`](Add-SinkEventLog)
+</p>
+</details>
 
-   [**Add-EnrichWithErrorRecord**](Add-EnrichWithErrorRecord)
+<details>
+<summary>Enrichers</summary>
+<p>
 
-   [**Add-EnrichWithProperty**](Add-EnrichWithProperty)
+[`Enrichers`](Enrichers)
 
-   [**Add-EnrichWithEnvironment**](Add-EnrichWithEnvironment)
+[`Add-EnrichWithErrorRecord`](Add-EnrichWithErrorRecord)
 
-   [**Add-EnrichWithExceptionDetails**](Add-EnrichWithExceptionDetails)
+[`Add-EnrichWithProperty`](Add-EnrichWithProperty)
 
-   [**Add-EnrichWithProcessId**](Add-EnrichWithProcessId)
+[`Add-EnrichWithEnvironment`](Add-EnrichWithEnvironment)
 
-   [**Add-EnrichWithProcessName**](Add-EnrichWithProcessName)
+[`Add-EnrichWithExceptionDetails`](Add-EnrichWithExceptionDetails)
 
-  [**Write**](Write)
+[`Add-EnrichWithProcessId`](Add-EnrichWithProcessId)
 
-   [**Write-VerboseLog**](Write-VerboseLog)
+[`Add-EnrichWithProcessName`](Add-EnrichWithProcessName)
+</p>
+</details>
 
-   [**Write-DebugLog**](Write-DebugLog)
+<details>
+<summary>Write</summary>
+<p>
 
-   [**Write-InfoLog**](Write-InfoLog)
+[`Write-VerboseLog`](Write-VerboseLog)
 
-   [**Write-WarningLog**](Write-WarningLog)
+[`Write-DebugLog`](Write-DebugLog)
 
-   [**Write-ErrorLog**](Write-ErrorLog)
+[`Write-InfoLog`](Write-InfoLog)
 
-   [**Write-FatalLog**](Write-FatalLog)
+[`Write-WarningLog`](Write-WarningLog)
+
+[`Write-ErrorLog`](Write-ErrorLog)
+
+[`Write-FatalLog`](Write-FatalLog)
+</p>
+</details>
