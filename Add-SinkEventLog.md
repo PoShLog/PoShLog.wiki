@@ -26,7 +26,7 @@ Add-SinkEventLog
 
 ## Description
 
-This cmdlet sinks log event messages into Windows Event Log. **Note that before first use you should run following as administrator to register your `-Source`(Sample Script). Notice the `-ManageEventSource` parameter.**
+This cmdlet sinks log event messages into Windows Event Log. **Note that before first use you should run following script as administrator to register your `-Source`(Sample Script). Notice the `-ManageEventSource` parameter.**
 
 ```ps1
 Import-Module PoShLog
