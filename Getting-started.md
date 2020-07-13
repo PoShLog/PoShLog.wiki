@@ -26,7 +26,7 @@ Follow [these instructions](https://docs.microsoft.com/en-us/powershell/scriptin
 
 Follow [these instructions](https://docs.microsoft.com/cs-cz/powershell/scripting/install/installing-powershell-core-on-macos?view=powershell-7) to install PowerShell on macOS.
 
-## Installation
+## Installation [![PowerShell Gallery](https://img.shields.io/powershellgallery/p/poshlog?color=blue)](https://www.powershellgallery.com/packages/PoShLog/)
 
 ### Stable [![psgallery](https://img.shields.io/powershellgallery/v/poshlog.svg)](https://www.powershellgallery.com/packages/PoShLog/)
 
