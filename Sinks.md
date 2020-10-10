@@ -1,6 +1,6 @@
 # Sinks
 
-Firts thing, you need to understand are sinks. Sinks are basically locations where we want to log our event messages. So for example, we have file sink, that logs into file, console sink that outputs into console host and so on. Here are [[supported sinks|Sinks]].
+Sinks are basically locations where we want to log our event messages. So for example, we have file sink, that logs into file, console sink that outputs into console host and so on. Here are [[supported sinks|Sinks]].
 
 You can see all Serilog(C# library, PoShLog is built upon) sinks [here](https://github.com/serilog/serilog/wiki/Provided-Sinks), but keep in mind, that at this moment PoShLog supports just few of them. If you would like to implement sink into PoShLog, please raise an [issue](https://github.com/PoShLog/PoShLog/issues).
 
