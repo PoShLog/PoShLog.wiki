@@ -137,11 +137,11 @@ Specifies the level at which events will be written to standard error.
 
 ##### `-Theme`
 
-The theme to apply to the styled output. If not specified uses Serilog.Sinks.SystemConsole.Themes.SystemConsoleTheme.Literate.
+The theme to apply to the styled output. If not specified uses [Serilog.Sinks.SystemConsole.Themes.SystemConsoleTheme.Literate](https://github.com/serilog/serilog-sinks-console/blob/dev/src/Serilog.Sinks.Console/Sinks/SystemConsole/Themes/SystemConsoleThemes.cs).
 
 |||
 |-|-|
-| Type: | Serilog.Sinks.SystemConsole.Themes.ConsoleTheme |
+| Type: | [Serilog.Sinks.SystemConsole.Themes.ConsoleTheme](https://github.com/serilog/serilog-sinks-console/tree/dev/src/Serilog.Sinks.Console/Sinks/SystemConsole/Themes) |
 | Position: | Named |
 | Default value: | None |
 | Accept pipeline input: | False |
