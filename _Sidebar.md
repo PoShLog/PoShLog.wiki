@@ -5,9 +5,9 @@
 
 [Usage](Usage)
 
-[Extensions](Extension-modules)
-
 [Cmdlets](Cmdlets)
+
+[Extensions](Extension-modules)
 
 <details>
 <summary>Core</summary>
