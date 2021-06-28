@@ -16,3 +16,5 @@ You can see all Serilog(C# library, PoShLog is built upon) sinks [here](https://
 * [**Add-SinkExceptionless**](Add-SinkExceptionless)
 * [**Add-SinkEventLog**](Add-SinkEventLog)
 * [**Add-SinkElasticsearch**](https://github.com/mamidenn/PoShLog.Sinks.Elasticsearch)
+* [**Add-SinkSeq**](https://github.com/PoShLog/PoShLog.Sinks.Seq)
+* [**Add-SinkMSSqlServer**](https://github.com/PoShLog/PoShLog.Sinks.MSSqlServer)
