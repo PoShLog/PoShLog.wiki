@@ -46,6 +46,8 @@
 [`Add-SinkExceptionless`](Add-SinkExceptionless)
 
 [`Add-SinkEventLog`](Add-SinkEventLog)
+
+[`Add-SinkElasticsearch`](https://github.com/mamidenn/PoShLog.Sinks.Elasticsearch)
 </p>
 </details>
 
