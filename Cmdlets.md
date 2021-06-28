@@ -18,7 +18,10 @@
 * **[[Add-SinkPowerShell|Add-SinkPowerShell]]** - Writes log events into PowerShell streams
 * **[[Add-SinkFile|Add-SinkFile]]** - Write log events to the specified file
 * **[[Add-SinkExceptionless|Add-SinkExceptionless]]** - Write log events into [exceptionless.com](https://exceptionless.com/) **`EXTENSION`**
-* **[[Add-SinkEventLog|Add-SinkEventLog]]** - Write log events into Windows Event Log **`EXTENSION`**
+* **[[Add-SinkEventLog|Add-SinkEventLog]]** - Writes log events into Windows Event Log **`EXTENSION`**
+* **[[Add-SinkElasticsearch|]]** - Writes log messages to Elasticsearch [**`EXTENSION`**](https://github.com/mamidenn/PoShLog.Sinks.Elasticsearch)
+* **[[Add-SinkSeq|Add-SinkSeq]]** - Writes log messages to Seq [**`EXTENSION`**](https://github.com/PoShLog/PoShLog.Sinks.Seq)
+* **[[Add-SinkMSSqlServer|Add-SinkMSSqlServer]]** - Writes log messages into MSSQL server databse [**`EXTENSION`**](https://github.com/PoShLog/PoShLog.Sinks.MSSqlServer)
 
 ## Enrichment cmdlets
 
