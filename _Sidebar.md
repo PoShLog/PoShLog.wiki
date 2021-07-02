@@ -39,7 +39,11 @@
 
 [`Add-SinkConsole`](Add-SinkConsole)
 
-[`Add-SinkPowerShell`](Add-SinkPowerShell)
+[`Add-SinkElasticsearch`](https://github.com/mamidenn/PoShLog.Sinks.Elasticsearch)
+
+[`Add-SinkEventLog`](Add-SinkEventLog)
+
+[`Add-SinkExceptionless`](Add-SinkExceptionless)
 
 [`Add-SinkFile`](Add-SinkFile)
 
@@ -47,15 +51,12 @@
 
 [`Add-SinkNotepad`](Add-SinkNotepad)
 
+[`Add-SinkPowerShell`](Add-SinkPowerShell)
+
 [`Add-SinkSeq`](Add-SinkSeq)
-
-[`Add-SinkExceptionless`](Add-SinkExceptionless)
-
-[`Add-SinkEventLog`](Add-SinkEventLog)
 
 [`Add-SinkSyslog`](Add-SinkSyslog)
 
-[`Add-SinkElasticsearch`](https://github.com/mamidenn/PoShLog.Sinks.Elasticsearch)
 </p>
 </details>
 

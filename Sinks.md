@@ -14,12 +14,10 @@ You can see all Serilog(C# library, PoShLog is built upon) sinks [here](https://
 
 **`These sinks must be installed separately! See each cmdlet documentation for more information.`**
 
+* [**Add-SinkElasticsearch**](https://github.com/mamidenn/PoShLog.Sinks.Elasticsearch)
+* [**Add-SinkEventLog**](Add-SinkEventLog)
+* [**Add-SinkExceptionless**](Add-SinkExceptionless)
 * [**Add-SinkMSSqlServer**](Add-SinkMSSqlServer)
 * [**Add-SinkNotepad**](Add-SinkNotepad)
 * [**Add-SinkSeq**](Add-SinkSeq)
-* [**Add-SinkExceptionless**](Add-SinkExceptionless)
-* [**Add-SinkEventLog**](Add-SinkEventLog)
-* [**Add-SinkElasticsearch**](https://github.com/mamidenn/PoShLog.Sinks.Elasticsearch)
-* [**Add-SinkSeq**](https://github.com/PoShLog/PoShLog.Sinks.Seq)
-* [**Add-SinkMSSqlServer**](https://github.com/PoShLog/PoShLog.Sinks.MSSqlServer)
 * [**Add-SinkSyslog**](Add-SinkSyslog)
