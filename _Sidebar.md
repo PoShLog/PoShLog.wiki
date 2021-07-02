@@ -43,9 +43,17 @@
 
 [`Add-SinkFile`](Add-SinkFile)
 
+[`Add-SinkMSSqlServer`](Add-SinkMSSqlServer)
+
+[`Add-SinkNotepad`](Add-SinkNotepad)
+
+[`Add-SinkSeq`](Add-SinkSeq)
+
 [`Add-SinkExceptionless`](Add-SinkExceptionless)
 
 [`Add-SinkEventLog`](Add-SinkEventLog)
+
+[`Add-SinkSyslog`](Add-SinkSyslog)
 
 [`Add-SinkElasticsearch`](https://github.com/mamidenn/PoShLog.Sinks.Elasticsearch)
 </p>
@@ -54,8 +62,6 @@
 <details>
 <summary>Enrichers</summary>
 <p>
-
-[`Enrichers`](Enrichers)
 
 [`Add-EnrichWithErrorRecord`](Add-EnrichWithErrorRecord)
 
