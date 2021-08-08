@@ -152,7 +152,7 @@ Close-Logger
 
 ### Publish module to powershellgallery.com
 
-* Sing into and go to [powershellgallery.com](https://www.powershellgallery.com/) - [API Keys](https://www.powershellgallery.com/account/apikeys)
+* Sign into powershellgallery.com and go to [powershellgallery.com](https://www.powershellgallery.com/) - [API Keys](https://www.powershellgallery.com/account/apikeys)
 * Click `Create`
 * Enter `Key Name`, expiration and select scopes `Push` - `Push new packages and package versions`
 * Click `Create`
