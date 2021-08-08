@@ -8,7 +8,8 @@ Write-InformationLog
     [-Logger <ILogger>]
     [-Exception <Exception>]
     [-PropertyValues <Object[]>]
-    [-PassThru] [<CommonParameters>
+    [-PassThru]
+    [<CommonParameters>]
 ```
 
 ```ps1
@@ -79,6 +80,23 @@ try{
 catch{
     Write-InformationLog 'Error occurred while doing some business!' -Exception $_.Exception
 }
+```
+
+##### Example 5: Using `-PassThru` parameter
+
+If for whatever reason you want to output a log message as string, you can use `-PassThru` parameter. Keep in mind that message will still be logged using all sinks.
+
+```ps1
+$message = Write-InformationLog 'Some {What} that will be passed thru' -PropertyValues 'message' -PassThru
+$message # Contains string: "Some message that will be passed thru"
+```
+
+You can alter ouputted message using `Set-DefaultMessageFormatter` cmdlet. ![](https://img.shields.io/badge/PoShLog-v2.2.0%2B-blue)
+
+```ps1
+Set-DefaultMessageFormatter -Template '[{Timestamp:HH:mm:ss} {Level:u3}] {Message:lj}'
+$message = Write-InformationLog 'Some {What} that will be passed thru' -PropertyValues 'message' -PassThru
+$message # Contains string: "[10:26:53 INF] Some message that will be passed thru"
 ```
 
 ## Parameters
