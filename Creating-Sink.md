@@ -1,6 +1,6 @@
 # Creating Sink
 
-In PoShLog we use sinks to log messages in particular places. You will learn how to create your own sink on this page.
+In PoShLog we use sinks to log messages in particular places. You will learn how to create your own sink on this page. **If you want to start building - skip to [Using PoShLog.Sinks.Template section](#Using-PoShLog.Sinks.Template)**
 
 ## Project structure
 
