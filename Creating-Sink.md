@@ -10,7 +10,7 @@ In PoShLog we use sinks to log messages in particular places. You will learn how
             * Add-SinkSinkName.ps1 - *Main sink function - **This is where we wrap C# code***
     * `lib` - *Libraries built from Dependencies.csproj. These are later loaded by module into appdomain.*
     * `output` - *Final module built by `PoShLog.Sinks.SinkName.Build.ps1` script*
-    * `Dependencies.csproj` - *C# project file is used to hold information about C#(nuget) libraies, that our project needs and is later used to build dlls into `\lib` folder.*
+    * `Dependencies.csproj` - *C# project file is used to hold information about C#(nuget) libraries, that our project needs and is later used to build dlls into `\lib` folder.*
     * `PoShLog.Sinks.SinkName.Build.ps1` - *Build script - prepares module for publish into `output` directory.*
     * `PoShLog.Sinks.SinkName.psd1` - *Module manifest*
     * `PoShLog.Sinks.SinkName.psm1` - *Main module file*
