@@ -65,7 +65,7 @@ So all we need is `Serilog.Sinks.Notepad.dll`, because it has only one dependenc
 </Project>
 ```
 
-We just add reference to sink we need, then build this project file using `dotnet` command and it will get all necessay libraries(*dlls*) automatically - This step is done in `PoShLog.Sinks.SinkName.Build.ps1`. All librareies are then prepared in `output` folder and loaded in PS session using `Add-PackageTypes "$PSScriptRoot\lib"` in main module file - `PoShLog.Sinks.SinkName.psm1`.
+We just add reference to sink we need, then build this project file using `dotnet` command and it will get all necessay libraries(*dlls*) automatically - This step is done in `PoShLog.Sinks.SinkName.Build.ps1`. All librareies are then prepared in `lib` folder and loaded in PS session using `Add-PackageTypes "$PSScriptRoot\lib"` in main module file - `PoShLog.Sinks.SinkName.psm1`.
 
 Then we can call Serilog.Sinks.Notepad C# methods from powershell. In this case we would like to call the `Notepad()` extension method(*see `.WriteTo.Notepad()` above*) to register notepad sink.
 
