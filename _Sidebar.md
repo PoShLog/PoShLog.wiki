@@ -39,6 +39,8 @@
 
 [`Add-SinkConsole`](Add-SinkConsole)
 
+[`Add-SinkDataDog`](https://github.com/cdhunt/PoShLog.Sinks.Datadog)
+
 [`Add-SinkElasticsearch`](https://github.com/mamidenn/PoShLog.Sinks.Elasticsearch)
 
 [`Add-SinkEventLog`](Add-SinkEventLog)
