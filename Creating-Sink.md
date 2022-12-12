@@ -131,7 +131,7 @@ You can see sink nuget name and version on top:
 
 ### Test your module
 
-* Run `Import-Module .\PoShLog.Sinks.YourSinkName\src\output\PoShLog.Sinks.YourSinkName\`
+* Run `Import-Module .\PoShLog.Sinks.YourSinkName\src\output\PoShLog.Sinks.YourSinkName`
 * Run
 ```ps1
 New-Logger |
