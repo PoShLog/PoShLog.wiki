@@ -22,3 +22,4 @@ You can see all Serilog(C# library, PoShLog is built upon) sinks [here](https://
 * [**Add-SinkNotepad**](Add-SinkNotepad)
 * [**Add-SinkSeq**](Add-SinkSeq)
 * [**Add-SinkSyslog**](Add-SinkSyslog)
+* [**Add-SinkElmahIo**](https://github.com/elmahio/PoShLog.Sinks.ElmahIo)
