@@ -12,8 +12,10 @@ PoShLog is extensible just like Serilog. In order to add more cmdlets, you can i
 
 * [**PoShLog.Sinks.Exceptionless**](https://github.com/PoShLog/PoShLog.Sinks.Exceptionless) - Contains sink that publishes log messages to [Exceptionless.com](https://exceptionless.com/).
 
-* [**PoShLog.Sinks.MSSqlServer**](https://github.com/PoShLog/PoShLog.Sinks.MSSqlServer) - Contains sink that writes log messages into MSSQL server databse
+* [**PoShLog.Sinks.MSSqlServer**](https://github.com/PoShLog/PoShLog.Sinks.MSSqlServer) - Contains sink that writes log messages into MSSQL server database
 
 * [**PoShLog.Sinks.Syslog**](https://github.com/gitbute/PoShLog.Sinks.Syslog) - Contains a sink that publishes log messages to syslog servers
 
 * [**PoShLog.Sinks.Seq**](https://github.com/PoShLog/PoShLog.Sinks.Seq) - Contains sink that publishes log messages to [Seq](https://datalust.co/seq)
+
+* [**PoShLog.Sinks.Splunk**](https://github.com/mikepowell/PoShLog.Sinks.Splunk) - Contains a sink that publishes log messages to a [Splunk HTTP event collector](https://docs.splunk.com/Documentation/Splunk/9.1.3/Data/UsetheHTTPEventCollector).
