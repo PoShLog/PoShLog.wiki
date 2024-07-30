@@ -8,7 +8,7 @@ These instructions will get you a copy of PoShLog up and running.
 
 Windows 10 ships with [PowerShell](https://docs.microsoft.com/cs-cz/powershell/scripting/install/installing-windows-powershell) version 5.1. To open it, press <kbd>![Windows Key](http://i.stack.imgur.com/Rfuw7.png)</kbd>+<kbd>R</kbd>, type `powershell` and hit <kbd>Enter</kbd>. If you are fine with this version, you can skip to [installation](#Installation) step.
 
-I recommend using latest version, [PowerShell 7](https://devblogs.microsoft.com/powershell/announcing-powershell-7-0/). I assume you have [.NET Core SDK](https://dotnet.microsoft.com/download) installed, if not, follow [this link](https://dotnet.microsoft.com/download), click `Download .NET Core SDK` and when it's downloaded, install it. It features lots of [usefull commands](https://docs.microsoft.com/da-dk/dotnet/core/tools/), especialy if you are .NET developer. If you have .NET Core SDK installed, you can run(either from `cmd` or `powershell`):
+I recommend using latest version, [PowerShell 7](https://devblogs.microsoft.com/powershell/announcing-powershell-7-0/). I assume you have [.NET Core SDK](https://dotnet.microsoft.com/download) installed, if not, follow [this link](https://dotnet.microsoft.com/download), click `Download .NET Core SDK` and when it's downloaded, install it. It features lots of [useful commands](https://docs.microsoft.com/da-dk/dotnet/core/tools/), especially if you are .NET developer. If you have .NET Core SDK installed, you can run(either from `cmd` or `powershell`):
 
 ```ps1
 dotnet tool install --global powershell
