@@ -44,7 +44,7 @@ Now let't see what happens when we try to log event messages:
 Write-VerboseLog 'Verbose message that is not logged because logger minimum level'
 Write-Debug 'Debug message that is not logged because logger minimum level'
 Write-InfoLog 'Information message that is not logged because logger minimum level'
-Write-InfoLog 'Warning message that gets logged'
+Write-WarningLog 'Warning message that gets logged'
 ```
 
 Outputs:
